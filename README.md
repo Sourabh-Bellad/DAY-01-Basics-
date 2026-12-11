@@ -1,4 +1,3 @@
-# DAY-01-Basics-
 # SQL Practice
 
 Daily SQL practice using MySQL 8 and MySQL Workbench. I am preparing for Power BI / data developer roles.
